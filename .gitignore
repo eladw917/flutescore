@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+server/uploads/*
+server/output/*
+!server/uploads/.gitkeep
+!server/output/.gitkeep
+*.log

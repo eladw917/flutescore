@@ -1,0 +1,15 @@
+{
+  "name": "flutescore",
+  "version": "1.0.0",
+  "description": "Scan sheet music and play as flute",
+  "private": true,
+  "scripts": {
+    "server": "cd server && node app.js",
+    "client": "cd client && npm run dev",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
